@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "lastUpdated": "2026-06-20T07:27:40.8331490Z",
+    "seriesName": "归文斋系列",
+    "games": [
+        {
+            "appId": 919330,
+            "releaseStatus": "Released",
+            "customCoverUrl": "",
+            "fallbackTitle": "替身",
+            "fallbackDescription": "一段校园里的离奇传说，带你进入传统日式黑白漫画的恐怖故事中。共同见证那些熟悉的场景和细思极恐的瞬间。"
+        },
+        {
+            "appId": 2027960,
+            "releaseStatus": "Released",
+            "customCoverUrl": "",
+            "fallbackTitle": "潜入",
+            "fallbackDescription": "在帝英凌高中，失踪少女的传言不断蔓延。返校的交换生孟江楠，意外踏入校园深处的黑暗。重制版以黑白漫画风格重现恐怖氛围，带来全新演出与系统升级。你敢直面真相吗？"
+        },
+        {
+            "appId": 2998290,
+            "releaseStatus": "ComingSoon",
+            "customCoverUrl": "",
+            "fallbackTitle": "异人",
+            "fallbackDescription": "《诡闻斋-异人》是一部黑白漫画风格的校园怪谈类视觉小说游戏。故事发生在帝英陵高中，讲述了男主角王哲，一个相貌平平、瘦弱的男生，为了获得更多女生的芳心，以及实现自己的特殊实验研究，在追求各色女生的过程中，卷入了一连串荒唐离奇的事件，并阴差阳错地陷入了更大的阴暗之中。最终能否如愿以偿，取决于玩家的每一次选择"
+        },
+        {
+            "appId": 4598530,
+            "releaseStatus": "ComingSoon",
+            "customCoverUrl": "",
+            "fallbackTitle": "异界·魔校",
+            "fallbackDescription": "剧情AVG × 解谜 × 多结局。你被困在扭曲校园，必须参与残酷生存试炼，每一次选择都潜藏危机。探索复杂场景，收集线索破解规则，逐步揭开校园背后的惊人真相。在谎言、背叛与信任交织中，你将体验心理极限的紧张感，每个决定都可能改变角色关系、揭示秘密，甚至决定谁能幸存。"
+        }
+    ]
+}
